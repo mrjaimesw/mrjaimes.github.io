@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MrJaimes — Apps, Herramientas y Software</title>
+  <meta name="description" content="Desarrollo independiente de aplicaciones, herramientas digitales y software optimizado por MrJaimes." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/tokens.css" />
+  <link rel="stylesheet" href="./css/base.css" />
+  <link rel="stylesheet" href="./css/components.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="./index.html" class="brand">MR<span class="accent">JAIMES</span></a>
+      <nav class="nav-links" aria-label="Navegación principal">
+        <a href="#catalogo">Catálogo</a>
+        <a href="#sobre-mi">Enfoque</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <span class="hero-badge">● DESARROLLO INDEPENDIENTE</span>
+        <h1>Apps y herramientas listas para <span class="accent">usar al instante</span></h1>
+        <p>
+          Software ligero, utilidades prácticas y proyectos digitales construidos con enfoque en rendimiento, simplicidad y entrega directa.
+        </p>
+        <div class="hero-actions">
+          <a href="#catalogo" class="btn btn-primary">Explorar catálogo</a>
+          <a href="#sobre-mi" class="btn btn-secondary">Cómo funciona</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="catalog-section" id="catalogo">
+      <div class="container">
+        <div class="catalog-toolbar">
+          <h2 class="section-title">Productos <span class="accent">disponibles</span></h2>
+          <div class="controls-group">
+            <input
+              type="search"
+              id="searchInput"
+              class="search-input"
+              placeholder="Buscar app o herramienta..."
+              aria-label="Buscar producto"
+            />
+            <div class="filters" role="group" aria-label="Filtrar por categoría">
+              <button class="filter-btn active" data-category="all" type="button">Todos</button>
+              <button class="filter-btn" data-category="apps" type="button">Apps</button>
+              <button class="filter-btn" data-category="tools" type="button">Herramientas</button>
+              <button class="filter-btn" data-category="os" type="button">OS / Sistemas</button>
+            </div>
+          </div>
+        </div>
+
+        <div id="catalogContainer"></div>
+      </div>
+    </section>
+
+    <section class="catalog-section" id="sobre-mi">
+      <div class="container">
+        <div class="spec-box">
+          <strong style="color: var(--text-snow);">Entrega directa y sin rodeos:</strong>
+          Cada producto incluye detalles claros de compatibilidad y se gestiona mediante enlace seguro en Guaybo con acceso inmediato tras confirmar el pago.
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© <span id="currentYear"></span> MrJaimes. Todos los derechos reservados.</span>
+      <span>mrjaimes.pages.dev</span>
+    </div>
+  </footer>
+
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>

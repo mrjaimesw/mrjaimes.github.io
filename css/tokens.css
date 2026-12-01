@@ -1,0 +1,24 @@
+:root {
+  --bg-void: #0B0B0B;
+  --bg-surface: #121218;
+  --bg-surface-hover: #181724;
+  --text-snow: #F2F6FC;
+  --text-muted: rgba(242, 246, 252, 0.72);
+  --text-subtle: rgba(242, 246, 252, 0.5);
+
+  --primary: #432383;
+  --primary-hover: #532CA1;
+  --primary-tint: #A78BFA;
+  --primary-glow: rgba(67, 35, 131, 0.35);
+
+  --border-subtle: rgba(242, 246, 252, 0.1);
+  --border-accent: rgba(167, 139, 250, 0.4);
+
+  --font-title: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --container-max: 1040px;
+}
